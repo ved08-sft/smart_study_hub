@@ -1,0 +1,42 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.Smart_Study_Hub" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/primary_accent</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/surface_variant</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+
+        <!-- Custom styles -->
+        <item name="materialButtonStyle">@style/Widget.SmartStudyHub.Button</item>
+        <item name="materialCardViewStyle">@style/Widget.SmartStudyHub.Card</item>
+    </style>
+
+    <style name="Widget.SmartStudyHub.Button" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/primary_accent</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.SmartStudyHub.Button</item>
+    </style>
+
+    <style name="ShapeAppearance.SmartStudyHub.Button" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerSize">10dp</item>
+    </style>
+
+    <style name="Widget.SmartStudyHub.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">4dp</item>
+    </style>
+
+    <style name="Theme.Smart_Study_Hub.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.Smart_Study_Hub</item>
+    </style>
+</resources>

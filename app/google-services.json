@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "276863754379",
+    "project_id": "smart-study-hub-7a1cf",
+    "storage_bucket": "smart-study-hub-7a1cf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:276863754379:android:cd2a060695fc383a31f48e",
+        "android_client_info": {
+          "package_name": "com.example.smart_study_hub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7zk4o8znYbzwFCF9EZb2bwknPNN369jM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

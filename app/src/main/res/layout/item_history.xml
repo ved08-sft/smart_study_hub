@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardBackgroundColor="@color/surface"
+    app:cardCornerRadius="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/dateTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/primary_accent"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:fillViewport="true"
+            android:scrollbars="none">
+
+            <TableLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:shrinkColumns="*"
+                android:stretchColumns="*">
+
+                <TableRow>
+
+                    <TextView
+                        android:text="Tasks Done (+3)"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:paddingEnd="12dp" />
+
+                    <TextView
+                        android:text="Tasks Missed (-1.5)"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:paddingEnd="12dp" />
+
+                    <TextView
+                        android:text="Uploads"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:paddingEnd="12dp" />
+
+                    <TextView
+                        android:text="Downloads on Uploads"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:paddingEnd="12dp" />
+
+                    <TextView
+                        android:text="Points Balance"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="11sp"
+                        android:textStyle="bold" />
+                </TableRow>
+
+                <TableRow android:layout_marginTop="8dp">
+
+                    <TextView
+                        android:id="@+id/tasksCompletedTv"
+                        android:textColor="@color/white"
+                        android:textSize="14sp"
+                        android:paddingEnd="12dp" />
+
+                    <TextView
+                        android:id="@+id/tasksMissedTv"
+                        android:textColor="@color/white"
+                        android:textSize="14sp"
+                        android:paddingEnd="12dp" />
+
+                    <TextView
+                        android:id="@+id/uploadsTv"
+                        android:textColor="@color/white"
+                        android:textSize="14sp"
+                        android:paddingEnd="12dp" />
+
+                    <TextView
+                        android:id="@+id/downloadsTv"
+                        android:textColor="@color/white"
+                        android:textSize="14sp"
+                        android:paddingEnd="12dp" />
+
+                    <TextView
+                        android:id="@+id/pointsTv"
+                        android:textColor="@color/white"
+                        android:textSize="14sp" />
+                </TableRow>
+            </TableLayout>
+        </HorizontalScrollView>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
